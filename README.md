@@ -63,7 +63,7 @@ A small, local document Q&A app. It uses local LLM models and hybrid search to a
 
 Demo image:
 
-![Demo image](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAAWgmWQ0AAAAASUVORK5CYII=)
+![Demo image](image.png)
 
 Quick steps (very simple):
 
